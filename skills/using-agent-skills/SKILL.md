@@ -36,6 +36,7 @@ Task arrives
     │   ├── Performance concerns? ────→ performance-optimization
     │   └── Accessibility concerns? ──→ accessibility-engineering
     ├── Committing/branching? ─────────→ git-workflow-and-versioning
+    │   └── Open PR red or has feedback? → iterate-pr
     ├── CI/CD pipeline work? ──────────→ ci-cd-and-automation
     ├── Deprecating/migrating? ────────→ deprecation-and-migration
     ├── Writing docs/ADRs? ───────────→ documentation-and-adrs

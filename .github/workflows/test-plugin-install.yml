@@ -58,6 +58,9 @@ jobs:
       - name: Test staged-secret scan reference
         run: node --test scripts/staged-secret-scan-test.js
 
+      - name: Test iterate-pr feedback script
+        run: python3 skills/iterate-pr/scripts/test_fetch_pr_feedback.py
+
       - name: Test session-start hook payload
         run: bash hooks/session-start-test.sh
 

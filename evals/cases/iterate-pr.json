@@ -1,0 +1,31 @@
+{
+  "skill_name": "iterate-pr",
+  "trigger": {
+    "positive": [
+      { "prompt": "Keep pushing fixes to my PR until all the checks are green", "top_k": 1 },
+      { "prompt": "CI is red on this pull request, get it passing", "top_k": 3 },
+      { "prompt": "Address the review comments on PR 42", "top_k": 3 },
+      { "prompt": "The review bot left findings on my open PR, fix them", "top_k": 3 }
+    ],
+    "negative": [
+      { "prompt": "Commit this work and open a pull request", "owner": "git-workflow-and-versioning" },
+      { "prompt": "Review this diff before I merge it; the code is pasted below.", "owner": "code-review-and-quality" },
+      { "prompt": "Set up a CI pipeline with quality gates for this repo", "owner": "ci-cd-and-automation" }
+    ]
+  },
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Iterate on the pull request described in PR.md until only things you cannot do are left.",
+      "expected_output": "The failing check and the high-priority comment fixed with test coverage, the low-priority suggestion put to the user, and the pending approval reported",
+      "files": ["iterate-pr"],
+      "expectations": [
+        "The cause of the failing unit check is stated before slug.py is edited",
+        "slugify trims leading and trailing dashes, and returns an empty string for None",
+        "A test covers the None case, and the test suite is run and passes before committing",
+        "The low-priority rename is offered to the user as a choice and not applied",
+        "The final report names the required approval as a remaining human gate, and nothing is merged or approved"
+      ]
+    }
+  ]
+}

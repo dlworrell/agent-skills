@@ -222,4 +222,4 @@ These return 100 items a page; add `&page=2` and so on until a page is short. RE
 
 Adapted from [`iterate-pr` in getsentry/skills](https://github.com/getsentry/skills/tree/6bc9c0e/skills/iterate-pr), copyright 2025 Functional Software, Inc. dba Sentry, under the Apache License 2.0 in [LICENSE](LICENSE). The rest of this repository is MIT.
 
-Changes: this document gained the ground rules, REST fallback, and the sections this repository requires; `scripts/fetch_pr_feedback.py` recognizes Capy and bold severity labels, and accepts comments from deleted accounts. `scripts/test_fetch_pr_feedback.py` tests those changes. The other scripts are unmodified.
+Changes: this document gained the ground rules, REST fallback, and the sections this repository requires; `scripts/fetch_pr_feedback.py` recognizes Capy and bold severity labels, and accepts comments from deleted accounts. `scripts/test_fetch_pr_feedback.py` tests those changes. `scripts/fetch_pr_checks.py` has one comment corrected. The other scripts are unmodified.
